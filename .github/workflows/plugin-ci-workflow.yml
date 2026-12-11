@@ -38,7 +38,7 @@ concurrency:
 
 jobs:
   integration-test:
-    uses: Cacti/.github/.github/workflows/plugin-ci.yml@59721114644bf9269f0695365ee69e1cf6ccbd7b # ci/shared-plugin-tests
+    uses: somethingwithproof/.github/.github/workflows/plugin-ci.yml@c62db70c0b804729910d5ee490eab1eaaa02f0c0 # test/plugin-ci-e2e
     with:
       plugin_dir: cycle
       tools_ref: 8acb679c797aed1aaa95e307c4b838f073c91703
