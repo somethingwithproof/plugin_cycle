@@ -1,0 +1,14 @@
+name: Supply Chain (e2e)
+
+on:
+  push:
+    branches: [chore/sc-e2e, chore/sc-e2e-base]
+  pull_request:
+    branches: [chore/sc-e2e-base]
+
+permissions:
+  contents: read
+
+jobs:
+  supply-chain:
+    uses: somethingwithproof/.github/.github/workflows/supply-chain.yml@35d2e6454a79ee5e06eefff4bf2946250f5b8636
