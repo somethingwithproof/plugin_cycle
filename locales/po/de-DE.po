@@ -20,7 +20,7 @@ msgstr ""
 
 #: cycle.php
 msgid "No Graphs Found Matching Criteria"
-msgstr "Keine Diagramme entsprechender Kriterien gefunden"
+msgstr "Keine Diagramme gefunden, die den Kriterien entsprechen"
 
 #: cycle.php
 msgid "Cycle Graph Filter"
