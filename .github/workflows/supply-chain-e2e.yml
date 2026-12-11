@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   supply-chain:
-    uses: somethingwithproof/.github/.github/workflows/supply-chain.yml@35d2e6454a79ee5e06eefff4bf2946250f5b8636
+    uses: somethingwithproof/.github/.github/workflows/supply-chain.yml@44b6e0b6acd1cbc277604f1d8d53ccbdaafe7ee8
