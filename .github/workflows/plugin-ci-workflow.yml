@@ -38,7 +38,11 @@ concurrency:
 
 jobs:
   integration-test:
-    uses: somethingwithproof/.github/.github/workflows/plugin-ci.yml@0b61ee6e9edeb681df00816f306fe156357b9fd5 # ci/plugin-ci-reusable
+    uses: Cacti/.github/.github/workflows/plugin-ci.yml@59721114644bf9269f0695365ee69e1cf6ccbd7b # ci/shared-plugin-tests
     with:
-      plugin: cycle
-      extra-php-extensions: ''
+      plugin_dir: cycle
+      tools_ref: 8acb679c797aed1aaa95e307c4b838f073c91703
+      plugin_checks: |
+        php tests/bin/validate-manifest.php
+        printf '%s' 1.2.x > tests/.cacti-version
+        if [ -n "$BASE_REF" ]; then php tests/bin/check-i18n-pot.php "$BASE_REF"; fi
